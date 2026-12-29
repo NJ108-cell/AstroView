@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/AstroView) · [Issues](https://github.com/NJ108-cell/AstroView/issues) · [Commits](https://github.com/NJ108-cell/AstroView/commits/master) · [Releases](https://github.com/NJ108-cell/AstroView/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>CELESTIAL FIELD NOTES</strong><br>Live sky coordinates, translated into an on-device observing view.</td><td align="center"><code>LOCATION</code><br>↓<br><code>EPHEMERIS</code><br>↓<br><code>SKY OVERLAY</code></td></tr></table>
+
+<details><summary>Open the observation panel</summary>
+
+[Explore features](#features) · [Technology](#technology-stack) · [Setup](#getting-started) · [Usage](#usage)
+
+</details>
+
 
 ## Overview
 
@@ -39,7 +46,7 @@ Use the platform-specific instructions in the detailed documentation to launch a
 
 ## Detailed documentation
 
-## 🌟 Overview
+##  Overview
 
 **AstroView** transforms your smartphone into a **personal planetarium**. Point your camera at the night sky and see **live positions** of stars, planets, Moon, satellites, and nebulae overlaid in real-time AR. 
 
@@ -47,7 +54,7 @@ Using **precise astronomical calculations**, **device GPS/IMU sensors**, and **c
 
 > **From any location on Earth, discover the universe above you in real-time**
 
-### 🎯 Real-World Impact
+###  Real-World Impact
 - **Astronomy enthusiasts** identify 1000+ celestial objects instantly
 - **Educators** bring interactive sky lessons to classrooms
 - **Researchers** validate satellite positions and orbital paths
@@ -55,7 +62,7 @@ Using **precise astronomical calculations**, **device GPS/IMU sensors**, and **c
 
 ---
 
-## 🚀 Features
+##  Features
 
 <div align="center">
 <table>
@@ -63,21 +70,21 @@ Using **precise astronomical calculations**, **device GPS/IMU sensors**, and **c
 <td width="50%">
 
 ### **Core Features**
-- 🌟 **Real-time AR overlay** of 1000+ stars, planets, Moon, satellites
-- 📱 **Sensor fusion** - GPS, gyroscope, accelerometer, magnetometer
-- 🎯 **99.8% positional accuracy** across all sky regions
-- 🌍 **Global coverage** - works from equator to poles
+-  **Real-time AR overlay** of 1000+ stars, planets, Moon, satellites
+-  **Sensor fusion** - GPS, gyroscope, accelerometer, magnetometer
+-  **99.8% positional accuracy** across all sky regions
+-  **Global coverage** - works from equator to poles
 - ⚡ **60fps smooth tracking** even on mid-range devices
 
 </td>
 <td width="50%">
 
 ### **Advanced Capabilities**
-- 🪐 **Deep sky objects** - nebulae, galaxies, star clusters
-- 🌠 **Meteor shower predictions** with trail visualization
-- 🛰️ **Live satellite tracking** (ISS, Starlink, etc.)
-- 📚 **Interactive object database** with scientific data
-- 🎨 **Night/red/dark modes** for astronomy preservation
+-  **Deep sky objects** - nebulae, galaxies, star clusters
+-  **Meteor shower predictions** with trail visualization
+-  **Live satellite tracking** (ISS, Starlink, etc.)
+-  **Interactive object database** with scientific data
+-  **Night/red/dark modes** for astronomy preservation
 
 </td>
 </tr>
@@ -86,7 +93,7 @@ Using **precise astronomical calculations**, **device GPS/IMU sensors**, and **c
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -104,11 +111,11 @@ Using **precise astronomical calculations**, **device GPS/IMU sensors**, and **c
 
 ---
 
-## 🏗 System Architecture
+##  System Architecture
 
 ```mermaid
 graph TB
-  A[📱 iOS Device] --> B[GPS + IMU Sensors]
+  A[ iOS Device] --> B[GPS + IMU Sensors]
   A --> C[Camera Feed]
   B --> D[Sensor Fusion<br/>Kalman Filter]
   C --> E[OpenCV Pose Estimation]
@@ -128,7 +135,7 @@ graph TB
 
 ---
 
-## 📈 Performance Metrics
+##  Performance Metrics
 
 <div align="center">
 
@@ -174,7 +181,7 @@ graph TB
 
 </div>
 
-### 📊 Key Metrics Table
+###  Key Metrics Table
 
 | Metric | Value | Benchmark |
 |--------|-------|-----------|
@@ -187,9 +194,9 @@ graph TB
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
-### 📲 iOS Installation
+###  iOS Installation
 
 ```bash
 # 1. Clone the repository
@@ -206,7 +213,7 @@ open AstroView.xcodeproj
 # Download from TestFlight link in Issues
 ```
 
-### 🖥 Desktop Demo (macOS)
+###  Desktop Demo (macOS)
 
 ```bash
 # Install dependencies
@@ -221,7 +228,7 @@ python src/main.py --camera
 
 ---
 
-## 💻 Usage
+##  Usage
 
 ```python
 # Example: Initialize AR Astronomy session
@@ -243,12 +250,12 @@ for obj in objects:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 
 ---
 
-## 📱 Output Preview
+##  Output Preview
 
 <div align="center">
 <img src="https://via.placeholder.com/800x450/0a192f/ffffff?text=AR+Sky+Overlay+Preview" alt="AstroView AR Demo" width="100%"/>
@@ -257,7 +264,7 @@ for obj in objects:
 
 ---
 
-## 🌌 Future Roadmap
+##  Future Roadmap
 
 ### Q2 2026
 - [ ] **Android ARCore support**
@@ -272,7 +279,7 @@ for obj in objects:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. **Fork** the repository
 2. **Create feature branch** (`git checkout -b feature/AmazingFeature`)
@@ -292,7 +299,7 @@ for obj in objects:
 
 ---
 
-## 📞 Contact
+##  Contact
 
 **Naman Jain**  
 **BTech Computer Science** | **AR & AI Developer**
