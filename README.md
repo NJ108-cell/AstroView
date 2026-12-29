@@ -13,6 +13,18 @@
 </details>
 
 
+<table>
+<tr><td colspan="5" align="center"><strong>ORBITAL OBSERVATORY / LIVE REPOSITORY PULSE</strong><br><sub>Project-level counters and activity, not account-wide profile totals.</sub></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/AstroView/stargazers"><img src="https://img.shields.io/github/stars/NJ108-cell/AstroView?style=for-the-badge&amp;color=7C5CFF&amp;logo=github&amp;logoColor=white" alt="AstroView Stars"></a> <a href="https://github.com/NJ108-cell/AstroView/network/members"><img src="https://img.shields.io/github/forks/NJ108-cell/AstroView?style=for-the-badge&amp;color=7C5CFF&amp;logo=github&amp;logoColor=white" alt="AstroView Forks"></a> <a href="https://github.com/NJ108-cell/AstroView/issues"><img src="https://img.shields.io/github/issues/NJ108-cell/AstroView?style=for-the-badge&amp;color=7C5CFF&amp;logo=github&amp;logoColor=white" alt="AstroView Issues"></a> <a href="https://github.com/NJ108-cell/AstroView/graphs/contributors"><img src="https://img.shields.io/github/contributors/NJ108-cell/AstroView?style=for-the-badge&amp;color=7C5CFF&amp;logo=github&amp;logoColor=white" alt="AstroView Contributors"></a> <a href="https://github.com/NJ108-cell/AstroView/pulse"><img src="https://img.shields.io/github/commit-activity/m/NJ108-cell/AstroView?style=for-the-badge&amp;color=7C5CFF&amp;logo=github&amp;logoColor=white" alt="AstroView Monthly commits"></a></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/AstroView/pulse">Activity timeline</a> · <a href="https://github.com/NJ108-cell/AstroView/graphs/languages">Language mix</a> · <a href="https://github.com/NJ108-cell/AstroView/graphs/contributors">Contributor graph</a> · <a href="https://github.com/NJ108-cell/AstroView/issues">Issue tracker</a></td></tr>
+</table>
+
+<details><summary>Explore the live project dashboard</summary>
+
+[Repository overview](https://github.com/NJ108-cell/AstroView) · [Commit history](https://github.com/NJ108-cell/AstroView/commits) · [Release history](https://github.com/NJ108-cell/AstroView/releases)
+
+</details>
+
 ## Overview
 
 AstroView is an astronomy experience for exploring objects in the sky using location-aware calculations and camera overlays.  
@@ -306,13 +318,13 @@ for obj in objects:
 
 <div align="center">
   <a href="https://linkedin.com/in/namandev">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:naman@astroview.app">
-    <img src="https://img.shields.io/badge/Email-naman@astroview.app-red?style=for-the-badge&logo=mail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Email-naman@astroview.app-red?style=for-the-badge&amp;logo=mail&amp;logoColor=white" alt="Email">
   </a>
   <a href="https://twitter.com/namandev">
-    <img src="https://img.shields.io/badge/Twitter-namandev-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
+    <img src="https://img.shields.io/badge/Twitter-namandev-1DA1F2?style=for-the-badge&amp;logo=twitter&amp;logoColor=white" alt="Twitter">
   </a>
 </div>
 
