@@ -1,26 +1,43 @@
-<div align="center">
-  <h1>AstroView</h1>
-  <img src="https://img.shields.io/badge/AR%20Astronomy-Real%20Time-blueviolet?style=for-the-badge&logo=augmented-reality" alt="AR Astronomy Badge">
-  <br><br>
-  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/OpenCV-4.9+-E71927?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
-  <img src="https://img.shields.io/badge/PyTorch-2.2+-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/ARKit-iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="ARKit">
-</div>
+# AstroView
 
-<p align="center">
-  <em>🌌 Real-time AR astronomy app that overlays true celestial positions on your camera view using device location and sensors</em>
-</p>
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/AstroView?style=flat-square)](https://github.com/NJ108-cell/AstroView/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/AstroView?style=flat-square&branch=master)](https://github.com/NJ108-cell/AstroView/commits/master) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/AstroView?style=flat-square)](https://github.com/NJ108-cell/AstroView)
 
-<div align="center">
-  <img src="https://img.shields.io/badge/⭐-Stargazers-6f4e37?style=social" alt="GitHub stars">
-  <img src="https://img.shields.io/badge/📱-iOS%20Ready-brightgreen?style=flat-square" alt="iOS Ready">
-  <img src="https://img.shields.io/badge/⚡-60fps-orange?style=flat-square" alt="60fps">
-  <img src="https://img.shields.io/badge/🌍-Global%20Coverage-blue?style=flat-square" alt="Global Coverage">
-  <img src="https://img.shields.io/badge/📊-99.8%20Accuracy-limegreen?style=flat-square" alt="Accuracy">
-</div>
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/AstroView) · [Issues](https://github.com/NJ108-cell/AstroView/issues) · [Commits](https://github.com/NJ108-cell/AstroView/commits/master) · [Releases](https://github.com/NJ108-cell/AstroView/releases)
 
----
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+
+## Overview
+
+AstroView is an astronomy experience for exploring objects in the sky using location-aware calculations and camera overlays.  
+Its stated scope includes stars, planets, the Moon, satellites, and nebulae.  
+The README documents desktop and mobile-oriented setup paths.  
+
+## Features
+
+- Explore sky objects using location-aware astronomy data.
+- Overlay celestial object positions in an augmented-reality view.
+- Use documented desktop and mobile setup paths.
+
+## Technology stack
+
+- **Languages / implementation:** JavaScript.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Follow the Quick Start and platform-specific instructions in the detailed documentation below.
+
+## Usage
+
+Use the platform-specific instructions in the detailed documentation to launch an astronomy view.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## 🌟 Overview
 
@@ -300,5 +317,3 @@ for obj in objects:
   <br><br>
   <sub>⭐ Star this repo if you found it useful!</sub>
 </div>
-
-
